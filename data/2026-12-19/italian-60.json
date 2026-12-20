@@ -1,0 +1,219 @@
+{
+  "generatedAt": "2026-12-20T08:17:05.957Z",
+  "leaderboardDate": "2026-12-19",
+  "source": {
+    "baseUrl": "https://api.monkeytype.com/leaderboards/daily",
+    "sourceUrlTemplate": "https://api.monkeytype.com/leaderboards/daily?pageSize={pageSize}&page={page}&mode={mode}&mode2={jsonStringMode2}&language={language}&daysBefore={daysBefore}",
+    "daysBefore": 1,
+    "pageSize": 200,
+    "mode": "time",
+    "mode2": "60",
+    "language": "italian",
+    "pages": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "data": {
+    "entries": [
+      {
+        "wpm": 134.11,
+        "acc": 99.27,
+        "timestamp": 1797679458000,
+        "raw": 134.11,
+        "consistency": 81.13,
+        "uid": "Uv3wQWVFYfWQuWJHditWifs5v0j1",
+        "name": "frarco",
+        "discordId": "1017738569550409728",
+        "rank": 1
+      },
+      {
+        "wpm": 101.8,
+        "acc": 94.63,
+        "timestamp": 1797715021000,
+        "raw": 101.8,
+        "consistency": 75.49,
+        "uid": "SKFuzBXJGSUBGEHPVAQnMCuMiPu1",
+        "name": "karimmo",
+        "discordId": "463308890889519104",
+        "discordAvatar": "27195bb57f4437c058a534b11400a90a",
+        "rank": 2
+      },
+      {
+        "wpm": 95.97,
+        "acc": 97.76,
+        "timestamp": 1797679607000,
+        "raw": 95.97,
+        "consistency": 75.23,
+        "uid": "fadJU3BlUJNhSeoPAnf0wLvG6KW2",
+        "name": "Giulioxk1",
+        "discordId": "369553386762272779",
+        "discordAvatar": "fc39bdb59d67e1c3df3b2b77fc98af67",
+        "rank": 3
+      },
+      {
+        "wpm": 94.2,
+        "acc": 97.77,
+        "timestamp": 1797693221000,
+        "raw": 95.8,
+        "consistency": 78.22,
+        "uid": "A2nGjywPWYaWEiShZmfBAU3QNHg1",
+        "name": "Albymitico1",
+        "rank": 4
+      },
+      {
+        "wpm": 91.98,
+        "acc": 96.1,
+        "timestamp": 1797702157000,
+        "raw": 92.98,
+        "consistency": 71.01,
+        "uid": "n7pnZWpZAPTvcCI5NL5vxvo13mI3",
+        "name": "Demegos",
+        "rank": 5
+      },
+      {
+        "wpm": 90.38,
+        "acc": 94.79,
+        "timestamp": 1797690094000,
+        "raw": 90.98,
+        "consistency": 72.71,
+        "uid": "IngoEuFHjEaZgDuEGARuYq3tEJ83",
+        "name": "morchd",
+        "discordId": "322103109243633667",
+        "discordAvatar": "22d9f429c708fc9a9d9eca17abd9f97a",
+        "rank": 6
+      },
+      {
+        "wpm": 84.37,
+        "acc": 94.35,
+        "timestamp": 1797704674000,
+        "raw": 91.97,
+        "consistency": 68.58,
+        "uid": "ZlUB0XTQalbQfHBn7UVu798NvK73",
+        "name": "THE_DEVELEOPER",
+        "rank": 7
+      },
+      {
+        "wpm": 80.99,
+        "acc": 95.52,
+        "timestamp": 1797658053000,
+        "raw": 84.19,
+        "consistency": 65.68,
+        "uid": "WlFC1eooWmS4d1kgdNdYxkk8RkZ2",
+        "name": "alt-account",
+        "rank": 8
+      },
+      {
+        "wpm": 76.39,
+        "acc": 96.96,
+        "timestamp": 1797718047000,
+        "raw": 76.39,
+        "consistency": 74.09,
+        "uid": "ny5N2SvCJfUvxrKR1j8yXGgoEgJ2",
+        "name": "_leo_",
+        "rank": 9
+      },
+      {
+        "wpm": 76.39,
+        "acc": 93.32,
+        "timestamp": 1797699549000,
+        "raw": 76.39,
+        "consistency": 68.04,
+        "uid": "BOEopy9ApJYC90XjiVShMdQmCTh2",
+        "name": "Bughi",
+        "rank": 10
+      },
+      {
+        "wpm": 67.6,
+        "acc": 94.43,
+        "timestamp": 1797691218000,
+        "raw": 67.6,
+        "consistency": 66.24,
+        "uid": "rs0IYllR6LRVt01h87HkA6YeFcn1",
+        "name": "pietempesti",
+        "rank": 11
+      },
+      {
+        "wpm": 63.99,
+        "acc": 94.15,
+        "timestamp": 1797721186000,
+        "raw": 63.99,
+        "consistency": 69.9,
+        "uid": "zEQXAofdikcQky9TQ0IvNE0gKQj2",
+        "name": "Giovancoso",
+        "rank": 12
+      },
+      {
+        "wpm": 56.6,
+        "acc": 94.12,
+        "timestamp": 1797714717000,
+        "raw": 57.4,
+        "consistency": 71.66,
+        "uid": "emk5CmS9wVdEaPsEMYCttfmD2Sx2",
+        "name": "SirTurtle",
+        "rank": 13
+      },
+      {
+        "wpm": 54,
+        "acc": 93.4,
+        "timestamp": 1797701053000,
+        "raw": 55.6,
+        "consistency": 62.54,
+        "uid": "wcGXQJxUnmea62HWlt8X33IRwFZ2",
+        "name": "Lorecerte",
+        "rank": 14
+      }
+    ],
+    "combinedEntryCount": 14
+  },
+  "pageSummaries": [
+    {
+      "page": 0,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=0&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 14,
+      "reportedMinWpm": 54,
+      "reportedPageSize": 200,
+      "entriesFetched": 14
+    },
+    {
+      "page": 1,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=1&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 14,
+      "reportedMinWpm": 54,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    },
+    {
+      "page": 2,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=2&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 14,
+      "reportedMinWpm": 54,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    },
+    {
+      "page": 3,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=3&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 14,
+      "reportedMinWpm": 54,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    },
+    {
+      "page": 4,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=4&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 14,
+      "reportedMinWpm": 54,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    }
+  ]
+}
