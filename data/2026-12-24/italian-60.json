@@ -1,0 +1,194 @@
+{
+  "generatedAt": "2026-12-25T09:06:34.540Z",
+  "leaderboardDate": "2026-12-24",
+  "source": {
+    "baseUrl": "https://api.monkeytype.com/leaderboards/daily",
+    "sourceUrlTemplate": "https://api.monkeytype.com/leaderboards/daily?pageSize={pageSize}&page={page}&mode={mode}&mode2={jsonStringMode2}&language={language}&daysBefore={daysBefore}",
+    "daysBefore": 1,
+    "pageSize": 200,
+    "mode": "time",
+    "mode2": "60",
+    "language": "italian",
+    "pages": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "data": {
+    "entries": [
+      {
+        "wpm": 143.18,
+        "acc": 98.91,
+        "timestamp": 1798073877000,
+        "raw": 145.98,
+        "consistency": 80.12,
+        "uid": "eC5Zhgh6ynhD4xOfHdEwTban05i1",
+        "name": "MarcoTogni.it",
+        "rank": 1
+      },
+      {
+        "wpm": 98.98,
+        "acc": 96.79,
+        "timestamp": 1798136962000,
+        "raw": 104.58,
+        "consistency": 76.42,
+        "uid": "5fej1RsExJVflHzAS32HTRTDTv32",
+        "name": "nikooo20",
+        "rank": 2
+      },
+      {
+        "wpm": 92,
+        "acc": 96.19,
+        "timestamp": 1798147425000,
+        "raw": 103,
+        "consistency": 78.97,
+        "uid": "F8lBZoBn22PamBA5xKcMSlxivhJ2",
+        "name": "seliro2",
+        "rank": 3
+      },
+      {
+        "wpm": 89.39,
+        "acc": 94.95,
+        "timestamp": 1798151932000,
+        "raw": 97.38,
+        "consistency": 81.8,
+        "uid": "I6Evv4onAHNdkCt2mYHxIrCXD543",
+        "name": "Matsss06",
+        "rank": 4
+      },
+      {
+        "wpm": 82.59,
+        "acc": 96.98,
+        "timestamp": 1798129808000,
+        "raw": 82.59,
+        "consistency": 72.54,
+        "uid": "ny5N2SvCJfUvxrKR1j8yXGgoEgJ2",
+        "name": "_leo_",
+        "rank": 5
+      },
+      {
+        "wpm": 76.57,
+        "acc": 92.58,
+        "timestamp": 1798121308000,
+        "raw": 76.57,
+        "consistency": 62.4,
+        "uid": "jemAICv1mkPZ55MwPTgi6z8Y86v1",
+        "name": "4lex-_-",
+        "rank": 6
+      },
+      {
+        "wpm": 69.19,
+        "acc": 98.33,
+        "timestamp": 1798084862000,
+        "raw": 70.79,
+        "consistency": 74,
+        "uid": "P0pAt7TK1qONicrJBmPNukfpJgp2",
+        "name": "phanbahung12345",
+        "rank": 7
+      },
+      {
+        "wpm": 62.79,
+        "acc": 93.49,
+        "timestamp": 1798129049000,
+        "raw": 62.79,
+        "consistency": 62.92,
+        "uid": "zEQXAofdikcQky9TQ0IvNE0gKQj2",
+        "name": "Giovancoso",
+        "rank": 8
+      },
+      {
+        "wpm": 59.79,
+        "acc": 90.78,
+        "timestamp": 1798084879000,
+        "raw": 62.59,
+        "consistency": 66.29,
+        "uid": "NJDbQUPMApgvBBzdFfzrBcT4dwj1",
+        "name": "tanphongprooo",
+        "rank": 9
+      },
+      {
+        "wpm": 55.19,
+        "acc": 92.6,
+        "timestamp": 1798105358000,
+        "raw": 57.79,
+        "consistency": 65.05,
+        "uid": "7WtmuKZC7AWsNiN3HEBZgoDvmes1",
+        "name": "ozio77",
+        "rank": 10
+      },
+      {
+        "wpm": 54.39,
+        "acc": 86.49,
+        "timestamp": 1798156097000,
+        "raw": 68.39,
+        "consistency": 64.09,
+        "uid": "HNzLcZHArTec9iQXWVEbOJx1IjE2",
+        "name": "nick654",
+        "rank": 11
+      },
+      {
+        "wpm": 44.99,
+        "acc": 88.5,
+        "timestamp": 1798099340000,
+        "raw": 51.99,
+        "consistency": 51.2,
+        "uid": "nZ2repiLqBWmtabGUWb2uekjkjq2",
+        "name": "RemoteBit",
+        "discordId": "234301981903028225",
+        "discordAvatar": "8e2bd059ad995bc2c286b888ed027937",
+        "rank": 12
+      }
+    ],
+    "combinedEntryCount": 12
+  },
+  "pageSummaries": [
+    {
+      "page": 0,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=0&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 12,
+      "reportedMinWpm": 44.99,
+      "reportedPageSize": 200,
+      "entriesFetched": 12
+    },
+    {
+      "page": 1,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=1&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 12,
+      "reportedMinWpm": 44.99,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    },
+    {
+      "page": 2,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=2&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 12,
+      "reportedMinWpm": 44.99,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    },
+    {
+      "page": 3,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=3&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 12,
+      "reportedMinWpm": 44.99,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    },
+    {
+      "page": 4,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=4&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 12,
+      "reportedMinWpm": 44.99,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    }
+  ]
+}
