@@ -1,0 +1,156 @@
+{
+  "generatedAt": "2026-12-26T08:44:29.442Z",
+  "leaderboardDate": "2026-12-25",
+  "source": {
+    "baseUrl": "https://api.monkeytype.com/leaderboards/daily",
+    "sourceUrlTemplate": "https://api.monkeytype.com/leaderboards/daily?pageSize={pageSize}&page={page}&mode={mode}&mode2={jsonStringMode2}&language={language}&daysBefore={daysBefore}",
+    "daysBefore": 1,
+    "pageSize": 200,
+    "mode": "time",
+    "mode2": "60",
+    "language": "italian",
+    "pages": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "data": {
+    "entries": [
+      {
+        "wpm": 114.4,
+        "acc": 95.7,
+        "timestamp": 1798231015000,
+        "raw": 115.2,
+        "consistency": 79.73,
+        "uid": "SKFuzBXJGSUBGEHPVAQnMCuMiPu1",
+        "name": "karimmo",
+        "discordId": "463308890889519104",
+        "discordAvatar": "27195bb57f4437c058a534b11400a90a",
+        "rank": 1
+      },
+      {
+        "wpm": 112.2,
+        "acc": 98.97,
+        "timestamp": 1798230012000,
+        "raw": 116.6,
+        "consistency": 78.54,
+        "uid": "5fej1RsExJVflHzAS32HTRTDTv32",
+        "name": "nikooo20",
+        "rank": 2
+      },
+      {
+        "wpm": 91.8,
+        "acc": 91.83,
+        "timestamp": 1798202289000,
+        "raw": 91.8,
+        "consistency": 61.52,
+        "uid": "8Y711aRyf2NXND8xs2FVoRt2ADq2",
+        "name": "chssdk",
+        "rank": 3
+      },
+      {
+        "wpm": 80.79,
+        "acc": 91.09,
+        "timestamp": 1798158254000,
+        "raw": 80.79,
+        "consistency": 71.08,
+        "uid": "BOEopy9ApJYC90XjiVShMdQmCTh2",
+        "name": "Bughi",
+        "rank": 4
+      },
+      {
+        "wpm": 75.8,
+        "acc": 96.51,
+        "timestamp": 1798171481000,
+        "raw": 75.8,
+        "consistency": 64.87,
+        "uid": "gloN8U9WRCSWuxHhX3YWkbX477s2",
+        "name": "Leo_leonis",
+        "rank": 5
+      },
+      {
+        "wpm": 74.79,
+        "acc": 93.56,
+        "timestamp": 1798240080000,
+        "raw": 74.79,
+        "consistency": 70.56,
+        "uid": "mwAS0GqRIfRbSZDBVt44NFzCQDt2",
+        "name": "CristianTond0021",
+        "rank": 6
+      },
+      {
+        "wpm": 69.78,
+        "acc": 89.66,
+        "timestamp": 1798229976000,
+        "raw": 70.58,
+        "consistency": 57.91,
+        "uid": "oQMjLVYAeocAgwGF7xgyvjL1rqt2",
+        "name": "Antonio_Bisconti",
+        "discordId": "1133463918568812755",
+        "discordAvatar": "9643bbd2eade5485fa31a041cb5d5b97",
+        "rank": 7
+      },
+      {
+        "wpm": 62.6,
+        "acc": 93.45,
+        "timestamp": 1798217281000,
+        "raw": 62.6,
+        "consistency": 66.09,
+        "uid": "dp5zVuENuKdDCp2fq65idsaZUia2",
+        "name": "THEBeast08",
+        "rank": 8
+      }
+    ],
+    "combinedEntryCount": 8
+  },
+  "pageSummaries": [
+    {
+      "page": 0,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=0&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 8,
+      "reportedMinWpm": 62.6,
+      "reportedPageSize": 200,
+      "entriesFetched": 8
+    },
+    {
+      "page": 1,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=1&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 8,
+      "reportedMinWpm": 62.6,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    },
+    {
+      "page": 2,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=2&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 8,
+      "reportedMinWpm": 62.6,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    },
+    {
+      "page": 3,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=3&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 8,
+      "reportedMinWpm": 62.6,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    },
+    {
+      "page": 4,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=4&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 8,
+      "reportedMinWpm": 62.6,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    }
+  ]
+}
