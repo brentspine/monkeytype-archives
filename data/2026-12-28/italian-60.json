@@ -1,0 +1,218 @@
+{
+  "generatedAt": "2026-12-29T09:41:49.848Z",
+  "leaderboardDate": "2026-12-28",
+  "source": {
+    "baseUrl": "https://api.monkeytype.com/leaderboards/daily",
+    "sourceUrlTemplate": "https://api.monkeytype.com/leaderboards/daily?pageSize={pageSize}&page={page}&mode={mode}&mode2={jsonStringMode2}&language={language}&daysBefore={daysBefore}",
+    "daysBefore": 1,
+    "pageSize": 200,
+    "mode": "time",
+    "mode2": "60",
+    "language": "italian",
+    "pages": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "data": {
+    "entries": [
+      {
+        "wpm": 143.58,
+        "acc": 98.66,
+        "timestamp": 1798465217000,
+        "raw": 148.58,
+        "consistency": 80.93,
+        "uid": "eC5Zhgh6ynhD4xOfHdEwTban05i1",
+        "name": "MarcoTogni.it",
+        "rank": 1
+      },
+      {
+        "wpm": 116.38,
+        "acc": 98.16,
+        "timestamp": 1798478988000,
+        "raw": 118.18,
+        "consistency": 80.36,
+        "uid": "8biLxniIxzTBPcjJZRE3u4ZXbAl2",
+        "name": "inkastle",
+        "rank": 2
+      },
+      {
+        "wpm": 113.6,
+        "acc": 96.48,
+        "timestamp": 1798426061000,
+        "raw": 113.6,
+        "consistency": 70.89,
+        "uid": "W4gjfn87qmNshMZbDDiAKNhezh92",
+        "name": "TqmmyDev",
+        "discordId": "537231379352780810",
+        "discordAvatar": "e862bf691804fbbcc3ed033602280cdb",
+        "rank": 3
+      },
+      {
+        "wpm": 110.36,
+        "acc": 99.82,
+        "timestamp": 1798455609000,
+        "raw": 111.96,
+        "consistency": 78.22,
+        "uid": "Xg5SxXNuOEgE4ECKNTeGLCIgT1D3",
+        "name": "PhantomAguilar",
+        "rank": 4
+      },
+      {
+        "wpm": 109.38,
+        "acc": 97.86,
+        "timestamp": 1798455466000,
+        "raw": 109.38,
+        "consistency": 82.66,
+        "uid": "22jHdQQBk8Np4iCp80dsfvSFmi12",
+        "name": "Dipi",
+        "rank": 5
+      },
+      {
+        "wpm": 93.38,
+        "acc": 96.75,
+        "timestamp": 1798495932000,
+        "raw": 94.78,
+        "consistency": 74.34,
+        "uid": "IngoEuFHjEaZgDuEGARuYq3tEJ83",
+        "name": "morchd",
+        "discordId": "322103109243633667",
+        "discordAvatar": "22d9f429c708fc9a9d9eca17abd9f97a",
+        "rank": 6
+      },
+      {
+        "wpm": 92.6,
+        "acc": 94.51,
+        "timestamp": 1798483927000,
+        "raw": 94,
+        "consistency": 66.22,
+        "uid": "8Y711aRyf2NXND8xs2FVoRt2ADq2",
+        "name": "chssdk",
+        "rank": 7
+      },
+      {
+        "wpm": 89.4,
+        "acc": 96.18,
+        "timestamp": 1798481293000,
+        "raw": 91,
+        "consistency": 73.71,
+        "uid": "ny5N2SvCJfUvxrKR1j8yXGgoEgJ2",
+        "name": "_leo_",
+        "rank": 8
+      },
+      {
+        "wpm": 86.6,
+        "acc": 92.59,
+        "timestamp": 1798501526000,
+        "raw": 86.6,
+        "consistency": 61.72,
+        "uid": "SKFuzBXJGSUBGEHPVAQnMCuMiPu1",
+        "name": "karimmo",
+        "discordId": "463308890889519104",
+        "discordAvatar": "27195bb57f4437c058a534b11400a90a",
+        "rank": 9
+      },
+      {
+        "wpm": 84.4,
+        "acc": 96.61,
+        "timestamp": 1798500001000,
+        "raw": 84.4,
+        "consistency": 61.62,
+        "uid": "mwzT9a5X2IUXkIkq6K8SygbcEfK2",
+        "name": "Issam170",
+        "rank": 10
+      },
+      {
+        "wpm": 67.8,
+        "acc": 94.74,
+        "timestamp": 1798438646000,
+        "raw": 67.8,
+        "consistency": 67.39,
+        "uid": "aSUZfrXuPbNBRFekh2yvzaTxuJh1",
+        "name": "xenomorphe",
+        "rank": 11
+      },
+      {
+        "wpm": 58.58,
+        "acc": 90.99,
+        "timestamp": 1798476041000,
+        "raw": 59.18,
+        "consistency": 63.31,
+        "uid": "f6cuJcv9oYabWd2PmInY9FAgDZt1",
+        "name": "Leuccio21",
+        "rank": 12
+      },
+      {
+        "wpm": 49.2,
+        "acc": 98.02,
+        "timestamp": 1798474153000,
+        "raw": 49.2,
+        "consistency": 77.92,
+        "uid": "mSlOQbUEBZQWC4brgTZaUdOyNCD3",
+        "name": "Mikiyami",
+        "rank": 13
+      },
+      {
+        "wpm": 39.79,
+        "acc": 96.67,
+        "timestamp": 1798478771000,
+        "raw": 40.79,
+        "consistency": 73.15,
+        "uid": "jWhrFbJTwQS631Xu21R2ipRN0JP2",
+        "name": "dariof4",
+        "rank": 14
+      }
+    ],
+    "combinedEntryCount": 14
+  },
+  "pageSummaries": [
+    {
+      "page": 0,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=0&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 14,
+      "reportedMinWpm": 39.79,
+      "reportedPageSize": 200,
+      "entriesFetched": 14
+    },
+    {
+      "page": 1,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=1&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 14,
+      "reportedMinWpm": 39.79,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    },
+    {
+      "page": 2,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=2&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 14,
+      "reportedMinWpm": 39.79,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    },
+    {
+      "page": 3,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=3&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 14,
+      "reportedMinWpm": 39.79,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    },
+    {
+      "page": 4,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=4&mode=time&language=italian&daysBefore=1&mode2=%2260%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 14,
+      "reportedMinWpm": 39.79,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    }
+  ]
+}

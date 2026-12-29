@@ -1,0 +1,904 @@
+{
+  "generatedAt": "2026-12-29T09:41:49.848Z",
+  "leaderboardDate": "2026-12-28",
+  "source": {
+    "baseUrl": "https://api.monkeytype.com/leaderboards/daily",
+    "sourceUrlTemplate": "https://api.monkeytype.com/leaderboards/daily?pageSize={pageSize}&page={page}&mode={mode}&mode2={jsonStringMode2}&language={language}&daysBefore={daysBefore}",
+    "daysBefore": 1,
+    "pageSize": 200,
+    "mode": "time",
+    "mode2": "15",
+    "language": "german",
+    "pages": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "data": {
+    "entries": [
+      {
+        "wpm": 180.8,
+        "acc": 96.62,
+        "timestamp": 1798425956000,
+        "raw": 189.6,
+        "consistency": 90.42,
+        "uid": "IIy4N7PNftPljggx8EmT1mRSTPh2",
+        "name": "salikuu",
+        "discordId": "443797007849750540",
+        "discordAvatar": "60f2176a54b2eb68e02624f2d4fbb003",
+        "rank": 1
+      },
+      {
+        "wpm": 171.09,
+        "acc": 98.22,
+        "timestamp": 1798500614000,
+        "raw": 179.88,
+        "consistency": 86.23,
+        "uid": "BMs8RJgWB3V3DkNw4i3upG1Er8Y2",
+        "name": "zimont",
+        "rank": 2
+      },
+      {
+        "wpm": 155.2,
+        "acc": 98.99,
+        "timestamp": 1798491285000,
+        "raw": 158.4,
+        "consistency": 90.34,
+        "uid": "69xt4aAYG2cXhj7EVtlwH9tsn3W2",
+        "name": "Zen_LoL",
+        "rank": 3
+      },
+      {
+        "wpm": 154.3,
+        "acc": 99.49,
+        "timestamp": 1798452978000,
+        "raw": 158.29,
+        "consistency": 92.58,
+        "uid": "fXkadCxwGmczwuuDebscsM8orWQ2",
+        "name": "Veloon",
+        "discordId": "377186873262604308",
+        "discordAvatar": "c98a089245e5cec2d524ab29b55a54eb",
+        "rank": 4
+      },
+      {
+        "wpm": 146.3,
+        "acc": 100,
+        "timestamp": 1798482982000,
+        "raw": 146.3,
+        "consistency": 82.5,
+        "uid": "8pMJmXAT4MULKECpAFfrhFHGQlk1",
+        "name": "nathan2008",
+        "rank": 5
+      },
+      {
+        "wpm": 142.4,
+        "acc": 97.38,
+        "timestamp": 1798451409000,
+        "raw": 152.8,
+        "consistency": 92.16,
+        "uid": "UbsM3txdjhMBbSeMroWyu2GZqUg2",
+        "name": "emptiin",
+        "rank": 6
+      },
+      {
+        "wpm": 141.6,
+        "acc": 95.72,
+        "timestamp": 1798489799000,
+        "raw": 149.6,
+        "consistency": 85.99,
+        "uid": "NS3zVzqQdcPvTqsULiA4eebIyi02",
+        "name": "JuliiianAT",
+        "rank": 7
+      },
+      {
+        "wpm": 141.6,
+        "acc": 90.35,
+        "timestamp": 1798485109000,
+        "raw": 182.4,
+        "consistency": 82.48,
+        "uid": "dqAzzakUDAQXNg5Vd809ll4SdmH3",
+        "name": "Naime_gr",
+        "discordId": "615457830476054528",
+        "discordAvatar": "c7fc248fec40147e41f7a704dc90b50b",
+        "rank": 8
+      },
+      {
+        "wpm": 140.8,
+        "acc": 98.88,
+        "timestamp": 1798477530000,
+        "raw": 140.8,
+        "consistency": 82.36,
+        "uid": "WAkGxkUvuRhRBcyOn4uPvXnaRsn1",
+        "name": "DerKhan",
+        "rank": 9
+      },
+      {
+        "wpm": 140.71,
+        "acc": 100,
+        "timestamp": 1798486637000,
+        "raw": 140.71,
+        "consistency": 88.16,
+        "uid": "slsHRVHdLZaKlWUXESGlckoRpVg1",
+        "name": "VoidMain75",
+        "rank": 10
+      },
+      {
+        "wpm": 135.11,
+        "acc": 93.89,
+        "timestamp": 1798466942000,
+        "raw": 143.9,
+        "consistency": 86.39,
+        "uid": "JP1TSx7r7Ocqd5zKm7JmA7znFlu1",
+        "name": "knirk",
+        "rank": 11
+      },
+      {
+        "wpm": 131.91,
+        "acc": 90.2,
+        "timestamp": 1798486964000,
+        "raw": 163.09,
+        "consistency": 83.06,
+        "uid": "FQ2e8nzVgGatbAOunViWDabvq0Y2",
+        "name": "ferdin._.nd",
+        "rank": 12
+      },
+      {
+        "wpm": 130.31,
+        "acc": 98.84,
+        "timestamp": 1798486366000,
+        "raw": 138.31,
+        "consistency": 82.7,
+        "uid": "bf26V26yPRcSabyG4uCfSV9uT8r1",
+        "name": "henri.",
+        "discordId": "830760615789854742",
+        "discordAvatar": "31a7e0e9700d72812287faa65d11b5c9",
+        "rank": 13
+      },
+      {
+        "wpm": 128,
+        "acc": 100,
+        "timestamp": 1798486186000,
+        "raw": 128,
+        "consistency": 91.16,
+        "uid": "3DKnpXybzbTdTzYIUruy9jpBpVt2",
+        "name": "michiihcim",
+        "rank": 14
+      },
+      {
+        "wpm": 127.2,
+        "acc": 100,
+        "timestamp": 1798480709000,
+        "raw": 127.2,
+        "consistency": 83.06,
+        "uid": "JHr4b8zV5Bc1uFIumQrfjMtDDYy1",
+        "name": "Eric_3141",
+        "rank": 15
+      },
+      {
+        "wpm": 126.4,
+        "acc": 99.37,
+        "timestamp": 1798467565000,
+        "raw": 126.4,
+        "consistency": 87.2,
+        "uid": "tJTOiOVOjjYFn0VEEgEo0TNznRC3",
+        "name": "Strohdecker",
+        "rank": 16
+      },
+      {
+        "wpm": 124.8,
+        "acc": 100,
+        "timestamp": 1798486591000,
+        "raw": 124.8,
+        "consistency": 74.4,
+        "uid": "R8rzW7bjVvSHVBhp1olFNqQwPpK2",
+        "name": "W0LE",
+        "rank": 17
+      },
+      {
+        "wpm": 122.4,
+        "acc": 99.35,
+        "timestamp": 1798477283000,
+        "raw": 122.4,
+        "consistency": 82.77,
+        "uid": "5nwTKIel6hVkCn0n3Ihw5yvEkp53",
+        "name": "FasterThenFast",
+        "rank": 18
+      },
+      {
+        "wpm": 120.72,
+        "acc": 96.45,
+        "timestamp": 1798453274000,
+        "raw": 135.11,
+        "consistency": 78.39,
+        "uid": "hWzlX7USHBg9S8gAYOftXsEH3I93",
+        "name": "RubberDomenik",
+        "rank": 19
+      },
+      {
+        "wpm": 120,
+        "acc": 96.43,
+        "timestamp": 1798462724000,
+        "raw": 134.4,
+        "consistency": 83.96,
+        "uid": "ID4riKj8ytMgZnXVBS6cUzypQth1",
+        "name": "INC_ECX",
+        "discordId": "521841220767580190",
+        "discordAvatar": "bb962f96ac94f2c2985a253c3490549f",
+        "rank": 20
+      },
+      {
+        "wpm": 116.8,
+        "acc": 100,
+        "timestamp": 1798464174000,
+        "raw": 116.8,
+        "consistency": 83.45,
+        "uid": "UrwMBB4s5KMeCIoWzXXCZTopbHj1",
+        "name": "secret_mesi",
+        "rank": 21
+      },
+      {
+        "wpm": 115.92,
+        "acc": 97.33,
+        "timestamp": 1798479112000,
+        "raw": 115.92,
+        "consistency": 76.62,
+        "uid": "iXJPeP8eaESty4lzV2gwZA9w2Wu1",
+        "name": "SirPing",
+        "discordId": "278522812841590785",
+        "discordAvatar": "66d7bab41e35d5ff31e71ab1c394bde5",
+        "rank": 22
+      },
+      {
+        "wpm": 115.12,
+        "acc": 96.86,
+        "timestamp": 1798494672000,
+        "raw": 127.12,
+        "consistency": 87.2,
+        "uid": "R50HMqdQz2Oxao7DOkmGaC93bS92",
+        "name": "Gaming_Hedgehog",
+        "discordId": "650230178298986506",
+        "discordAvatar": "12bc8b9e996bfd1a2fd21ee1dcd42701",
+        "rank": 23
+      },
+      {
+        "wpm": 115.12,
+        "acc": 95.51,
+        "timestamp": 1798450105000,
+        "raw": 122.32,
+        "consistency": 87.94,
+        "uid": "xDEUqUWpjpd1yQ797wKiLC1ntmi1",
+        "name": "LamaV10",
+        "rank": 24
+      },
+      {
+        "wpm": 114.32,
+        "acc": 99.31,
+        "timestamp": 1798461246000,
+        "raw": 114.32,
+        "consistency": 73.7,
+        "uid": "oPHglcvl3BgZX64xDcQ1s672MYD2",
+        "name": "drumlusar",
+        "rank": 25
+      },
+      {
+        "wpm": 114.32,
+        "acc": 97.97,
+        "timestamp": 1798491283000,
+        "raw": 118.32,
+        "consistency": 88.98,
+        "uid": "hA5YZsEsQxMsPEKe4WDb8OSzNsp1",
+        "name": "matrix187",
+        "rank": 26
+      },
+      {
+        "wpm": 111.13,
+        "acc": 97.9,
+        "timestamp": 1798456230000,
+        "raw": 111.13,
+        "consistency": 75.82,
+        "uid": "2EcF09UOqFaToMiFLR5QWF8G8gY2",
+        "name": "rasmus2",
+        "rank": 27
+      },
+      {
+        "wpm": 111.05,
+        "acc": 98.63,
+        "timestamp": 1798465252000,
+        "raw": 116.64,
+        "consistency": 86.75,
+        "uid": "Z0uuqIzb0OdOM2jSWsyRDCMPr1Y2",
+        "name": "Manchet",
+        "rank": 28
+      },
+      {
+        "wpm": 110.4,
+        "acc": 100,
+        "timestamp": 1798468235000,
+        "raw": 110.4,
+        "consistency": 72.45,
+        "uid": "pVnX2T4iuCaLVwmNANsmCQMA34R2",
+        "name": "Josua_",
+        "rank": 29
+      },
+      {
+        "wpm": 109.6,
+        "acc": 99.28,
+        "timestamp": 1798448544000,
+        "raw": 109.6,
+        "consistency": 77.83,
+        "uid": "1qpOGLPxCpfgyRy4fRZcZbYI1Kp1",
+        "name": "DifficultE",
+        "rank": 30
+      },
+      {
+        "wpm": 108.73,
+        "acc": 100,
+        "timestamp": 1798481471000,
+        "raw": 108.73,
+        "consistency": 85.78,
+        "uid": "eoebMvOSoFTE7MZXb4ylhqqfNgi2",
+        "name": "Leotzu",
+        "rank": 31
+      },
+      {
+        "wpm": 108.73,
+        "acc": 97.2,
+        "timestamp": 1798427417000,
+        "raw": 114.32,
+        "consistency": 83.36,
+        "uid": "uF4QOqyZyygL1dzNR1Xyh0eu7g23",
+        "name": "Marc55",
+        "discordId": "406556586761519107",
+        "discordAvatar": "8b12c6c73ef3036b383269e919496c34",
+        "rank": 32
+      },
+      {
+        "wpm": 105.53,
+        "acc": 97.06,
+        "timestamp": 1798477931000,
+        "raw": 105.53,
+        "consistency": 74.34,
+        "uid": "MvVCSYbEyvRgzX9VJXmk9MHcA623",
+        "name": "Circonflexe",
+        "rank": 33
+      },
+      {
+        "wpm": 104,
+        "acc": 98.48,
+        "timestamp": 1798491655000,
+        "raw": 104.8,
+        "consistency": 87.41,
+        "uid": "2VC8hcVAJlb1wOom6XabI4lCgnD2",
+        "name": "sudomax",
+        "rank": 34
+      },
+      {
+        "wpm": 103.93,
+        "acc": 100,
+        "timestamp": 1798462337000,
+        "raw": 103.93,
+        "consistency": 87.6,
+        "uid": "eQJoIKSVlyP7tKAcIszJgaOGRv53",
+        "name": "Lartor",
+        "discordId": "495257286869123072",
+        "discordAvatar": "5b0fc1f1dd24f648184286d92ed6dc5e",
+        "rank": 35
+      },
+      {
+        "wpm": 103.2,
+        "acc": 99.24,
+        "timestamp": 1798471306000,
+        "raw": 103.2,
+        "consistency": 76.55,
+        "uid": "DPG8OVJQFYPZF01b9PFP1jKgK1I3",
+        "name": "roinan",
+        "rank": 36
+      },
+      {
+        "wpm": 100.73,
+        "acc": 97.71,
+        "timestamp": 1798499005000,
+        "raw": 100.73,
+        "consistency": 79.75,
+        "uid": "nVJ0P1dow2UleNBX31BsBHD4b492",
+        "name": "AntiMetaist",
+        "rank": 37
+      },
+      {
+        "wpm": 99.93,
+        "acc": 100,
+        "timestamp": 1798465274000,
+        "raw": 99.93,
+        "consistency": 78.68,
+        "uid": "4yVlikVRcnaQbRtwpJmvtlidb8M2",
+        "name": "Be_Kay",
+        "discordId": "1112257458757447740",
+        "discordAvatar": "f04a8907e014547a895cd568e613bfc9",
+        "rank": 38
+      },
+      {
+        "wpm": 99.93,
+        "acc": 99.21,
+        "timestamp": 1798479122000,
+        "raw": 99.93,
+        "consistency": 83.28,
+        "uid": "PcSofM5T8pTknWbqsKshWwHdI4h2",
+        "name": "Gobo1",
+        "rank": 39
+      },
+      {
+        "wpm": 99.93,
+        "acc": 98.5,
+        "timestamp": 1798470252000,
+        "raw": 106.33,
+        "consistency": 85.23,
+        "uid": "4mifqcHPFabi0GLDQoUUOukBY7h2",
+        "name": "abuantar",
+        "rank": 40
+      },
+      {
+        "wpm": 99.93,
+        "acc": 97.67,
+        "timestamp": 1798483585000,
+        "raw": 99.93,
+        "consistency": 71.27,
+        "uid": "J7wpnO6Y8cWmFJomLhaoQGMdlRZ2",
+        "name": "Mehie_",
+        "rank": 41
+      },
+      {
+        "wpm": 99.87,
+        "acc": 100,
+        "timestamp": 1798455955000,
+        "raw": 99.87,
+        "consistency": 87.87,
+        "uid": "BRIbM32VXkSv6K8eCOc6ufOoQRH3",
+        "name": "kidrob",
+        "rank": 42
+      },
+      {
+        "wpm": 99.13,
+        "acc": 97.64,
+        "timestamp": 1798466077000,
+        "raw": 99.13,
+        "consistency": 70.48,
+        "uid": "YsFtVGYM00dXM0HPMak3R6qDSiQ2",
+        "name": "saturnsthunder",
+        "rank": 43
+      },
+      {
+        "wpm": 98.4,
+        "acc": 98.41,
+        "timestamp": 1798497765000,
+        "raw": 98.4,
+        "consistency": 76.27,
+        "uid": "Ynkh2viJjLedXeLAFbNPeXps6QH2",
+        "name": "Queraxe",
+        "discordId": "525676807392067595",
+        "discordAvatar": "fa84d414f6011af029867fc23fc901a4",
+        "rank": 44
+      },
+      {
+        "wpm": 98.4,
+        "acc": 94.78,
+        "timestamp": 1798480402000,
+        "raw": 102.4,
+        "consistency": 60.71,
+        "uid": "TXYcovk3ZGMtygKfbZ8nqdbgtNK2",
+        "name": "thanoss",
+        "rank": 45
+      },
+      {
+        "wpm": 97.53,
+        "acc": 97.6,
+        "timestamp": 1798473347000,
+        "raw": 97.53,
+        "consistency": 79.6,
+        "uid": "IXZdIIjPnHTAAnMTJFB7H526uVD3",
+        "name": "mathees",
+        "rank": 46
+      },
+      {
+        "wpm": 96.8,
+        "acc": 96.95,
+        "timestamp": 1798467396000,
+        "raw": 102.4,
+        "consistency": 69.43,
+        "uid": "DZgXpCNYwZWFYPUoAmRVw3wxzmA3",
+        "name": "SkxFy",
+        "discordId": "358239820633604096",
+        "discordAvatar": "0a4c2271e7b2df4dbb4e97b05e572003",
+        "rank": 47
+      },
+      {
+        "wpm": 95.94,
+        "acc": 97.56,
+        "timestamp": 1798485774000,
+        "raw": 95.94,
+        "consistency": 75.53,
+        "uid": "GbqP4BF4qsQ7GyHT2ZY1tcLQExt1",
+        "name": "blub7",
+        "rank": 48
+      },
+      {
+        "wpm": 94.34,
+        "acc": 100,
+        "timestamp": 1798479371000,
+        "raw": 94.34,
+        "consistency": 82.1,
+        "uid": "ZUvSB5nVqYV98iDZNEoGEYnT3vv2",
+        "name": "Firecat4000",
+        "rank": 49
+      },
+      {
+        "wpm": 93.6,
+        "acc": 99.15,
+        "timestamp": 1798420217000,
+        "raw": 94.4,
+        "consistency": 85.42,
+        "uid": "xG97XFwQNChsI7wPlNYdXhcopim2",
+        "name": "mimimiri",
+        "rank": 50
+      },
+      {
+        "wpm": 93.54,
+        "acc": 97.54,
+        "timestamp": 1798460210000,
+        "raw": 93.54,
+        "consistency": 83.9,
+        "uid": "Fq6CPIzdRPTLSprBQpOisiyUnwC3",
+        "name": "altshiftx",
+        "rank": 51
+      },
+      {
+        "wpm": 92.74,
+        "acc": 100,
+        "timestamp": 1798458874000,
+        "raw": 92.74,
+        "consistency": 83.33,
+        "uid": "fZBJAzvr8iQvOBt3Kh6FaAvq01q1",
+        "name": "AntonDerPro",
+        "rank": 52
+      },
+      {
+        "wpm": 91.14,
+        "acc": 98.28,
+        "timestamp": 1798483890000,
+        "raw": 91.14,
+        "consistency": 74.37,
+        "uid": "UxYDsXgroANqhTrxRNo3c4pGSjD2",
+        "name": "Eli4me",
+        "rank": 53
+      },
+      {
+        "wpm": 88.8,
+        "acc": 96.52,
+        "timestamp": 1798431913000,
+        "raw": 88.8,
+        "consistency": 79.42,
+        "uid": "BpBvawq9G5cJVlUt3DzyVAnsimW2",
+        "name": "Typing_Monke07",
+        "rank": 54
+      },
+      {
+        "wpm": 88.74,
+        "acc": 100,
+        "timestamp": 1798495685000,
+        "raw": 88.74,
+        "consistency": 78.61,
+        "uid": "LT9haUUM2aPflvkTX253StpzXhE2",
+        "name": "tiziannnn",
+        "rank": 55
+      },
+      {
+        "wpm": 88.74,
+        "acc": 96,
+        "timestamp": 1798480157000,
+        "raw": 99.93,
+        "consistency": 76.13,
+        "uid": "I8Nlhc9usiM9D0zxxpvRZpYULgl2",
+        "name": "ilikelickingtoes",
+        "rank": 56
+      },
+      {
+        "wpm": 86.34,
+        "acc": 94.87,
+        "timestamp": 1798465124000,
+        "raw": 89.54,
+        "consistency": 73.85,
+        "uid": "rysHAjEViWVUEf0pyHtyZQQrMZs1",
+        "name": "mags__",
+        "rank": 57
+      },
+      {
+        "wpm": 85.54,
+        "acc": 88.37,
+        "timestamp": 1798453128000,
+        "raw": 95.94,
+        "consistency": 71.27,
+        "uid": "wWxQy92OYZYNcU4lx0BpFrOUwse2",
+        "name": "rojadesign",
+        "discordId": "596005122035810307",
+        "discordAvatar": "64c90a75a049379b43ac836bb92afd2b",
+        "rank": 58
+      },
+      {
+        "wpm": 83.94,
+        "acc": 100,
+        "timestamp": 1798500373000,
+        "raw": 83.94,
+        "consistency": 82.17,
+        "uid": "8SVxrYCiCygPi5UINs388UMgf8L2",
+        "name": "Lirms",
+        "rank": 59
+      },
+      {
+        "wpm": 83.09,
+        "acc": 100,
+        "timestamp": 1798459917000,
+        "raw": 83.09,
+        "consistency": 79.29,
+        "uid": "BoQnEVZI7neUrD6YFZgBc0zm0kb2",
+        "name": "fuzzynine",
+        "discordId": "954780143660961864",
+        "discordAvatar": "dded41229b85e15ca9f487e9fd297270",
+        "rank": 60
+      },
+      {
+        "wpm": 82.4,
+        "acc": 97.27,
+        "timestamp": 1798476416000,
+        "raw": 88,
+        "consistency": 74.15,
+        "uid": "KqCoo0VeWJPRVhmA6MiNoXkor3J3",
+        "name": "buhx",
+        "rank": 61
+      },
+      {
+        "wpm": 82.35,
+        "acc": 94.17,
+        "timestamp": 1798498886000,
+        "raw": 92.74,
+        "consistency": 70.07,
+        "uid": "OSua7B3lleewRqggZgLYBwTs1662",
+        "name": "viruso",
+        "rank": 62
+      },
+      {
+        "wpm": 82.35,
+        "acc": 92.37,
+        "timestamp": 1798498248000,
+        "raw": 93.54,
+        "consistency": 76.39,
+        "uid": "1hKLXhU8eXXq8Mhs4aSBj4ZNj953",
+        "name": "pepe20min",
+        "rank": 63
+      },
+      {
+        "wpm": 79.95,
+        "acc": 96.61,
+        "timestamp": 1798478124000,
+        "raw": 93.54,
+        "consistency": 82.1,
+        "uid": "p2Cn8DO8KfbHg3NEO4JfwQimmI62",
+        "name": "dazyfreez",
+        "rank": 64
+      },
+      {
+        "wpm": 79.95,
+        "acc": 91.74,
+        "timestamp": 1798454859000,
+        "raw": 79.95,
+        "consistency": 70.93,
+        "uid": "OJUV95NT42faPSemhyEndXFhk0J3",
+        "name": "SmoKSmoKk",
+        "rank": 65
+      },
+      {
+        "wpm": 79.15,
+        "acc": 90.52,
+        "timestamp": 1798445553000,
+        "raw": 90.34,
+        "consistency": 66.46,
+        "uid": "Z4klqktQ7gZer23Dz8qP3lCtauI3",
+        "name": "Armignac",
+        "discordId": "314059964576432129",
+        "discordAvatar": "6fded0e6eafd94f262683a38e7d59d33",
+        "rank": 66
+      },
+      {
+        "wpm": 75.15,
+        "acc": 94,
+        "timestamp": 1798475422000,
+        "raw": 75.15,
+        "consistency": 65.51,
+        "uid": "h4fCORkJ8QbyXw3OXRNbo7PSd6T2",
+        "name": "KEins_Bo",
+        "rank": 67
+      },
+      {
+        "wpm": 73.55,
+        "acc": 95.37,
+        "timestamp": 1798485834000,
+        "raw": 83.94,
+        "consistency": 79.59,
+        "uid": "gQwfJj9P8bXb90grLRa9l1Wsd3H3",
+        "name": "derjan",
+        "rank": 68
+      },
+      {
+        "wpm": 72.8,
+        "acc": 98.91,
+        "timestamp": 1798420343000,
+        "raw": 72.8,
+        "consistency": 77.05,
+        "uid": "tMOZdkIsd0WHF6MFlYKkxX5WRJA2",
+        "name": "bassfisch",
+        "rank": 69
+      },
+      {
+        "wpm": 71.2,
+        "acc": 90.74,
+        "timestamp": 1798471902000,
+        "raw": 85.6,
+        "consistency": 63.37,
+        "uid": "XqUqU39C6XTQIc7fFiGa46tGx162",
+        "name": "GursiViBritania",
+        "rank": 70
+      },
+      {
+        "wpm": 70.4,
+        "acc": 98.88,
+        "timestamp": 1798452763000,
+        "raw": 70.4,
+        "consistency": 75.03,
+        "uid": "mrpc9pZkxkSIQR1ewIu5HHfysxw2",
+        "name": "Sahans",
+        "rank": 71
+      },
+      {
+        "wpm": 68,
+        "acc": 96.67,
+        "timestamp": 1798489003000,
+        "raw": 68,
+        "consistency": 75.66,
+        "uid": "KN9KZYa9vva3npoPZDonRW7laAK2",
+        "name": "sakier",
+        "rank": 72
+      },
+      {
+        "wpm": 67.95,
+        "acc": 90.2,
+        "timestamp": 1798459906000,
+        "raw": 79.95,
+        "consistency": 68.15,
+        "uid": "EMBTESTsPrMypp7ADlwgBVUZoIi2",
+        "name": "Flomo1234",
+        "discordId": "1222558181524246641",
+        "discordAvatar": "785e47cd9aab824f37a6db4ba730dfaa",
+        "rank": 73
+      },
+      {
+        "wpm": 64.8,
+        "acc": 90.63,
+        "timestamp": 1798489519000,
+        "raw": 75.2,
+        "consistency": 73.36,
+        "uid": "Bvt3Rl5AjRN16aST0vdoApSnNeO2",
+        "name": "toroaas",
+        "rank": 74
+      },
+      {
+        "wpm": 64,
+        "acc": 92.22,
+        "timestamp": 1798492520000,
+        "raw": 64,
+        "consistency": 70.82,
+        "uid": "JehkE8B5x5VQK9vwJO5xOvKDJeH2",
+        "name": "ludger",
+        "rank": 75
+      },
+      {
+        "wpm": 63.2,
+        "acc": 96.34,
+        "timestamp": 1798445701000,
+        "raw": 63.2,
+        "consistency": 68.06,
+        "uid": "3jssOwFWGWfEOvR5TeB5LR2AOEc2",
+        "name": "Zweeny",
+        "rank": 76
+      },
+      {
+        "wpm": 60.8,
+        "acc": 98.72,
+        "timestamp": 1798496509000,
+        "raw": 62.4,
+        "consistency": 69.23,
+        "uid": "c6xiGhvikcfzUpassejSSQAhI3L2",
+        "name": "t1mo99",
+        "rank": 77
+      },
+      {
+        "wpm": 58.4,
+        "acc": 90.8,
+        "timestamp": 1798473659000,
+        "raw": 63.2,
+        "consistency": 69.68,
+        "uid": "NicxEDKFfhcGdLm6hMr4qnrFC953",
+        "name": "Gavos",
+        "rank": 78
+      },
+      {
+        "wpm": 58.36,
+        "acc": 96.1,
+        "timestamp": 1798493222000,
+        "raw": 58.36,
+        "consistency": 65.99,
+        "uid": "gXrENBNjAbeGm1OYCmM2nwqk0a12",
+        "name": "suniltwo",
+        "rank": 79
+      },
+      {
+        "wpm": 55.2,
+        "acc": 93.02,
+        "timestamp": 1798420073000,
+        "raw": 66.4,
+        "consistency": 63.72,
+        "uid": "tAZQarRqdsRcTHFwQm4ZI4zG1Gk1",
+        "name": "xaycers",
+        "rank": 80
+      }
+    ],
+    "combinedEntryCount": 80
+  },
+  "pageSummaries": [
+    {
+      "page": 0,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=0&mode=time&language=german&daysBefore=1&mode2=%2215%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 80,
+      "reportedMinWpm": 55.2,
+      "reportedPageSize": 200,
+      "entriesFetched": 80
+    },
+    {
+      "page": 1,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=1&mode=time&language=german&daysBefore=1&mode2=%2215%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 80,
+      "reportedMinWpm": 55.2,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    },
+    {
+      "page": 2,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=2&mode=time&language=german&daysBefore=1&mode2=%2215%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 80,
+      "reportedMinWpm": 55.2,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    },
+    {
+      "page": 3,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=3&mode=time&language=german&daysBefore=1&mode2=%2215%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 80,
+      "reportedMinWpm": 55.2,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    },
+    {
+      "page": 4,
+      "url": "https://api.monkeytype.com/leaderboards/daily?pageSize=200&page=4&mode=time&language=german&daysBefore=1&mode2=%2215%22",
+      "message": "Daily leaderboard retrieved",
+      "reportedCount": 80,
+      "reportedMinWpm": 55.2,
+      "reportedPageSize": 200,
+      "entriesFetched": 0
+    }
+  ]
+}
